@@ -1,0 +1,35 @@
+*{
+    font-family: 'poppins', sans-serif;
+}
+
+span{
+    color: #3f65f0;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 6%;
+}
+
+.logo{
+    font-size: 40px;
+    font-weight: 600;
+}
+
+ul{
+    display: flex;
+    align-items: center;
+}
+
+li{
+    list-style-type: none;
+    padding: 8px 12px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+
+}
